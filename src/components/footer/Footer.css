@@ -1,0 +1,48 @@
+.footer{
+    background-color: var(--secondary);
+    justify-content: center;
+}
+
+.contacto{
+    justify-content: center;
+}
+.contacto>h1{
+    color:whitesmoke;
+    font-size: 1.5rem;
+    font-weight: 900;
+    justify-content: center;
+    display: flex;
+}
+
+.contacto>p{
+    color: gray;
+    display: flex;
+    justify-content: center;
+}
+.Imagen{
+    display: none;
+}
+
+.iconos>img{
+    width: 100%;
+}
+@media (width>=768px){
+    .Imagen{
+        display: block;
+        margin: 0;
+    }
+    .Imagen>img{
+        width: 50%;
+    }
+    .footer{
+        justify-content: space-between;
+        display: flex;
+    }
+    .iconos{
+        width: 100%;
+    }
+    .iconos>img{
+        justify-content:end ;
+        display: flex;
+    }
+}

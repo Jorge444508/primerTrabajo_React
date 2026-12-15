@@ -1,0 +1,52 @@
+.project{
+    background-color: rgb(216, 216, 216);
+}
+
+.project h2{
+    font-size: 2rem;
+    color: var(--secondary);
+}
+
+.cards__projects{
+    justify-items: normal;
+    gap: 20px;
+}
+.card__pro{
+    justify-content: center;
+    justify-items:center;
+    text-align: center;
+    background-color: white;
+}
+
+.project__img>img{
+    width: 50%;
+    border-radius: 15px;
+
+}
+
+.botones__normales>button{
+    border-radius: 15px;
+    background-color: var(--secondary);
+    border: none;
+    width: 50%;
+    height: 40px;
+    color: rgb(202, 193, 193);
+}
+
+
+
+.botones__normales{
+    justify-content: space-between;
+    display: flex;
+    gap: 50px;
+    width: 50%;
+}
+@media (width>=768px) {
+    .cards__projects{
+        display: flex;
+        justify-content: space-between;
+    }
+    .project__img{
+        width: 100%;
+    }
+}
